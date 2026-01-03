@@ -1,0 +1,57 @@
+*{
+  line-height: 1.6;
+}
+h1{
+  text-align: center;
+  color: crimson;
+}
+.p-3{
+  color: blueviolet;
+}
+.p-4{
+  font-style: oblique;
+}
+.ul-1{
+  font-size: larger;
+}
+#div-1{
+  background-color: coral;
+}
+.div-2{
+  color: chartreuse;
+  background-color: #ff4e00;
+  background-image: url(images/images.jpg);
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  width: 50%;
+  height: 400px;
+  margin-left: 25%;
+  border: 10px solid blanchedalmond;
+  border-radius: 20px;
+  box-shadow: 15px 15px 20px red ;
+}
+.div-3{
+  color: chartreuse;
+  background-color: #6b0f;
+  background-image: url(images/laptop-with-program-code-isometric-icon-software-development-programming-applications-dark-neon_39422-971.avif);
+  background-repeat: no-repeat;
+  width: 50%;
+  height: 400px;
+  margin-left: 25%;
+  border-radius: 20px;
+  border: 10px solid blanchedalmond;
+  box-shadow: 15px 15px 20px red ;
+}
+.div-4{
+  color: chartreuse;
+  background-color: #37d5d6;
+  background-image: url(images/Prerequisites-to-becoming-a-full-stack-developer-min.jpg);
+  background-repeat: no-repeat;
+  width: 50%;
+  height: 400px;
+  margin-left: 25%;
+  border: 10px solid blanchedalmond;
+  border-radius: 20px;
+  box-shadow: 15px 15px 20px red ;
+}
